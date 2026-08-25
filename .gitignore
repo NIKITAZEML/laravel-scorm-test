@@ -1,0 +1,43 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/app/private/*
+!/storage/app/private/.gitignore
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+/storage/*.key
+/storage/pail
+/bootstrap/cache/*.php
+/database/*.sqlite
+/database/*.sqlite-journal
+/vendor
+/.env
+/.env.*
+!.env.example
+/.phpactor.json
+/.phpunit.result.cache
+/Homestead.json
+/Homestead.yaml
+
+# Local development and IDE files
+.DS_Store
+Thumbs.db
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Package manager logs
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+
+# Composer credentials
+/auth.json

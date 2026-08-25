@@ -77,4 +77,4 @@ docker compose exec app php artisan migrate --seed
 php artisan test
 ```
 
-Лицензия проекта — MIT.
+
